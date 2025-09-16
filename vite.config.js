@@ -1,8 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Relative base so the build works on any GitHub Pages path without edits
+// https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: './'
+  base: '/Sprinboard-Start-Destroyer/',   // 👈 match your repo name
 })
